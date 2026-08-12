@@ -1,5 +1,5 @@
 import unittest
-from CircleCI.Prac5_CircleCI.main import to_upper
+from main import to_upper
 
 class MyTestCase(unittest.TestCase):
     def test_to_upper(self):
